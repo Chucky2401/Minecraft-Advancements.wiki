@@ -1,0 +1,1 @@
+Copyright **BlackWizard Company**© 2020
