@@ -2,7 +2,7 @@ Bienvenue sur le Wiki de Minecraft Advancements !
 
 Ici, vous pourrez trouver toutes les informations sur le programme !
 
-![Imgur](https://i.imgur.com/JXVQioEm.png)
+![Imgur](https://i.imgur.com/eu41M0Yl.png)
 
 ## Sommaire
 
